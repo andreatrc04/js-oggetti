@@ -15,12 +15,27 @@ const raccoltaZucchine = [
   { varieta: 'Nera di Milano', peso: 190, lunghezza: 17 },
   { varieta: 'Bianca di Trieste', peso: 140, lunghezza: 12 },
 ];
+let pesoTotaleZucchine = 0;
+const zucchineLungheAlmeno15 = [];
+const zucchineLungheMenoDi15 = [];
+let pesoTotaleZucchineLungeAlmeno15 = 0;
+let pesoTotaleZucchineLungheMenoDi15 = 0;
+raccoltaZucchine.forEach((zucchina) => {
+  pesoTotaleZucchine += zucchina.peso
+  if (zucchina.lunghezza >= 15) {
+    zucchineLungheAlmeno15.push(zucchina);
+  } else {
+    zucchineLungheMenoDi15.push(zucchina);
+  }
+})
 
-/*
-  STEPS
-  1 - Preparazione: quali dati ho già e che cosa devo stampare?
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
+zucchineLungheAlmeno15.forEach((zucchina) => {
+  pesoTotaleZucchineLungeAlmeno15 += zucchina.peso;
+})
+zucchineLungheMenoDi15.forEach((zucchina) => {
+  pesoTotaleZucchineLungheMenoDi15 += zucchina.peso;
+})
+console.log(`Zucchine raccolte: ${raccoltaZucchine.length}`);
+console.log(`Peso totale: ${pesoTotaleZucchine} g`);
+console.log(`Lunghe (da 15 cm in su): ${zucchineLungheAlmeno15.length}, ${pesoTotaleZucchineLungeAlmeno15} g`);
+console.log(`Corte (sotto i 15 cm): ${zucchineLungheMenoDi15.length}, ${pesoTotaleZucchineLungheMenoDi15} g`);

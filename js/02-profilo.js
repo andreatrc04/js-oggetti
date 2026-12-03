@@ -9,11 +9,10 @@ const profiloUtente = {
   annoIscrizione: 2024,
 };
 
-/*
-  STEPS
-  1 - Preparazione: quali dati ho già e che cosa devo stampare?
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
+console.log(`${profiloUtente.nome} vive a ${profiloUtente.citta}, telefono ${profiloUtente.telefono}`);
+profiloUtente.citta = "Bologna";
+profiloUtente.email = "giulia@esempio.it";
+delete profiloUtente.telefono;
+console.log(`${profiloUtente.nome} vive a ${profiloUtente.citta}, email ${profiloUtente.email}`);
+console.log(profiloUtente.telefono);
+console.log(profiloUtente);

@@ -9,12 +9,10 @@ const lavatriceScelta = {
   giriAlMinuto: 1200,
   classeEnergetica: 'A',
 };
-
-/*
-  STEPS
-  1 - Preparazione: quali dati ho già e che cosa devo stampare?
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
+let contaCaratteristiche = 0;
+for (let chiave in lavatriceScelta) {
+  let nomeCaratteristica = chiave;
+  console.log(`${nomeCaratteristica}: ${lavatriceScelta[nomeCaratteristica]}`);
+  contaCaratteristiche++;
+}
+console.log(`Caratteristiche: ${contaCaratteristiche}`);

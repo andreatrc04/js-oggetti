@@ -14,12 +14,13 @@ const squadraCalcetto = {
     { nome: 'Galli', numero: 10, ruolo: 'attaccante' },
   ],
 };
-
-/*
-  STEPS
-  1 - Preparazione: quali dati ho già e che cosa devo stampare?
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
+console.log(`${squadraCalcetto.nome} (${squadraCalcetto.citta})`);
+console.log(`Allenatore: ${squadraCalcetto.allenatore.nome} ${squadraCalcetto.allenatore.cognome}, ${squadraCalcetto.allenatore.anniEsperienza} anni di esperienza`);
+let attaccanti = squadraCalcetto.giocatori.filter((giocatore) => giocatore.ruolo === "attaccante");
+squadraCalcetto.giocatori.forEach(giocatore => {
+  console.log(`${giocatore.numero} · ${giocatore.nome}, ${giocatore.ruolo}`);
+});
+console.log(`Attaccanti: ${attaccanti.length}`);
+squadraCalcetto.giocatori.push({ nome: 'Marino', numero: 11, ruolo: "attaccante" });
+attaccanti = squadraCalcetto.giocatori.filter((giocatore) => giocatore.ruolo === "attaccante");
+console.log(`Dopo l'acquisto: ${squadraCalcetto.giocatori.length} giocatori, ${attaccanti.length} attaccanti`);

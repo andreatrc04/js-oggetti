@@ -9,11 +9,22 @@ const salaCinema = [
   ['libero', 'libero', 'libero', 'occupato', 'occupato'],
 ];
 
-/*
-  STEPS
-  1 - Preparazione: quali dati ho già e che cosa devo stampare?
-  2 -
-  3 -
-*/
+salaCinema[1][2] = "occupato";
+console.log("Prenotato: fila 2, posto 3");
 
-// # Il tuo codice
+let contaPostiLiberiTotali = 0;
+let totalePosti = 0;
+for (let i = 0; i < salaCinema.length; i++) {
+  let contaPostiLiberiInFila = 0;
+  for (let j = 0; j < salaCinema[i].length; j++) {
+    if (salaCinema[i][j] === "libero") {
+      contaPostiLiberiInFila++;
+      contaPostiLiberiTotali++;
+      totalePosti++;
+    } else {
+      totalePosti++
+    }
+  }
+  console.log(`Fila ${i + 1}, posti liberi: ${contaPostiLiberiInFila}`)
+}
+console.log(`Totale posti liberi: ${contaPostiLiberiTotali} su ${totalePosti}`)
